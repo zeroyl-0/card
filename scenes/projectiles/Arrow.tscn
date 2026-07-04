@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://d3e4f5a6b7c8"]
+
+[ext_resource type="Script" path="res://scenes/projectiles/Arrow.gd" id="1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 5.0
+
+[node name="Arrow" type="Area2D"]
+script = ExtResource("1")
+
+[node name="Sprite" type="ColorRect" parent="."]
+color = Color(1, 1, 0)
+rect_size = Vector2(16, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_1")

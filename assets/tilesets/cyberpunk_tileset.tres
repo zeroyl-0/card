@@ -1,0 +1,12 @@
+[gd_resource type="TileSet" load_steps=1 format=3 uid="uid://d9e0f1a2b3c4"]
+
+[resource]
+tile_size = Vector2(32, 32)
+tile_count = 6
+
+0/0 = ImageTexture
+1/0 = ImageTexture
+2/0 = ImageTexture
+3/0 = ImageTexture
+4/0 = ImageTexture
+5/0 = ImageTexture

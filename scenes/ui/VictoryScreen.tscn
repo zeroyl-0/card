@@ -1,0 +1,45 @@
+[gd_scene load_steps=3 format=3 uid="uid://b7c8d9e0f1a2"]
+
+[ext_resource type="Script" path="res://scenes/ui/VictoryScreen.gd" id="1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1"]
+bg_color = Color(0, 0, 0, 0.9)
+border_color = Color(0, 1, 0.6)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+
+[node name="VictoryScreen" type="CanvasLayer"]
+script = ExtResource("1")
+
+[node name="VictoryPanel" type="Panel" parent="."]
+margin_top = 200.0
+margin_left = 300.0
+size = Vector2(200, 250)
+
+[node name="VictoryLabel" type="Label" parent="VictoryPanel"]
+text = "VICTORY!"
+margin_top = 20.0
+margin_left = 50.0
+add_theme_font_size_override("font_size", 32)
+add_theme_color_override("font_color", Color(0, 1, 0.6))
+
+[node name="ScoreLabel" type="Label" parent="VictoryPanel"]
+text = "最终得分: 0"
+margin_top = 80.0
+margin_left = 50.0
+add_theme_font_size_override("font_size", 20)
+add_theme_color_override("font_color", Color(1, 1, 1))
+
+[node name="RetryButton" type="Button" parent="VictoryPanel"]
+text = "再来一局"
+margin_top = 150.0
+margin_left = 50.0
+size = Vector2(100, 40)
+
+[node name="MenuButton" type="Button" parent="VictoryPanel"]
+text = "返回菜单"
+margin_top = 200.0
+margin_left = 50.0
+size = Vector2(100, 40)

@@ -10,14 +10,24 @@ config_version=5
 
 [application]
 
-config/name="新建游戏项目"
+config/name="防线崩解"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+run/main_scene="res://scenes/main/Main.tscn"
+
+[autoload]
+
+GameManager="*res://autoload/GameManager.gd"
+EconomyManager="*res://autoload/EconomyManager.gd"
+WaveManager="*res://autoload/WaveManager.gd"
+PathManager="*res://autoload/PathManager.gd"
 
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+window/size/width=800
+window/size/height=600
 
 [physics]
 
