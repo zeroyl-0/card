@@ -42,6 +42,7 @@ add_theme_color_override("font_color", Color(1, 0.5, 0))
 [node name="PauseButton" type="Button" parent="HUD"]
 text = "⏸️"
 add_theme_stylebox_override("normal", SubResource("StyleBoxFlat_1"))
+pressed = callable(self, "_on_pause_button_pressed")
 
 [node name="WavePreviewPanel" type="Panel" parent="."]
 margin_top = 50.0
@@ -75,3 +76,4 @@ text = "开始波次 (空格)"
 margin_top = 70.0
 margin_left = 10.0
 size = Vector2(180, 25)
+pressed = callable(self, "_on_start_wave_button_pressed")

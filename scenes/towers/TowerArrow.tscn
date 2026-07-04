@@ -5,9 +5,8 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_1"]
 radius = 150.0
 
-[sub_resource type="ColorRect" id="ColorRect_1"]
-color = Color(0, 1, 0.6)
-rect_size = Vector2(32, 32)
+[sub_resource type="CircleShape2D" id="CircleShape2D_2"]
+radius = 150.0
 
 [node name="TowerArrow" type="Area2D"]
 script = ExtResource("1")
@@ -21,10 +20,17 @@ color = Color(0, 1, 0.6, 0.3)
 rect_size = Vector2(64, 64)
 position = Vector2(-16, -16)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-shape = SubResource("CircleShape2D_1")
-
-[node name="RangeComponent" type="RangeComponent" parent="."]
+[node name="RangeComponent" type="Area2D" parent="."]
+script = ExtResource("res://scripts/components/RangeComponent.gd")
 range = 150.0
 
-[node name="TargetingComponent" type="TargetingComponent" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RangeComponent"]
+shape = SubResource("CircleShape2D_2")
+
+[node name="RangeVisual" type="ColorRect" parent="RangeComponent"]
+color = Color(0, 1, 0.6, 0.2)
+rect_size = Vector2(300, 300)
+position = Vector2(-150, -150)
+
+[node name="TargetingComponent" type="Node" parent="."]
+script = ExtResource("res://scripts/components/TargetingComponent.gd")

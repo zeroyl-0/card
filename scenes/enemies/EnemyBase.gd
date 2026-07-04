@@ -27,7 +27,7 @@ enum ArmorType {
 @export var can_fly: bool = false
 
 @onready var health_component: HealthComponent = $HealthComponent
-@onready var sprite: Sprite2D = $Sprite2D
+@onready var sprite: ColorRect = $Sprite
 
 var current_speed: float = 0.0
 var status_effects: Dictionary = {}

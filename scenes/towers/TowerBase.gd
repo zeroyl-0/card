@@ -24,8 +24,8 @@ enum TowerType {
 
 @onready var range_component: RangeComponent = $RangeComponent
 @onready var targeting_component: TargetingComponent = $TargetingComponent
-@onready var sprite: Sprite2D = $Sprite2D
-@onready var glow: Sprite2D = $Glow
+@onready var sprite: ColorRect = $Sprite
+@onready var glow: ColorRect = $Glow
 
 var target: EnemyBase = null
 var cooldown: float = 0.0

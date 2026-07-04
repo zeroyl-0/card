@@ -66,3 +66,7 @@ func update_enemy_count(count: int):
 func _on_pause_button_pressed():
 	GameManager.toggle_pause()
 	pause_button.text = "▶️" if GameManager.is_paused else "⏸️"
+
+func _on_start_wave_button_pressed():
+	if GameManager.current_state == GameManager.GameState.PRE_WAVE:
+		GameManager.start_wave()

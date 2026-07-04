@@ -6,7 +6,7 @@ class_name RangeComponent
 @export var show_range: bool = true
 
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
-@onready var range_visual: Sprite2D = $RangeVisual
+@onready var range_visual: ColorRect = $RangeVisual
 
 func _ready():
 	update_range()
@@ -18,7 +18,8 @@ func update_range():
 	
 	if show_range:
 		range_visual.visible = true
-		range_visual.scale = Vector2(range * 2 / 100, range * 2 / 100)
+		range_visual.rect_size = Vector2(range * 2, range * 2)
+		range_visual.position = Vector2(-range, -range)
 	else:
 		range_visual.visible = false
 
